@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" role="img" aria-labelledby="title desc">
+  <title id="title">차량 연속 측위와 CCTV 관측의 연구 경계</title>
+  <desc id="desc">스테레오 영상과 IMU 측정은 cuVSLAM 연속 궤적에 들어간다. CCTV의 간헐적 위치 관측은 시간과 좌표 정렬 및 품질 확인 후 보정 실험에 사용된다.</desc>
+  <style>text{font-family:Arial,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;fill:#171717}.small{font-size:15px;fill:#555}.label{font-size:19px;font-weight:600}.line{stroke:#333;stroke-width:2;fill:none}.dash{stroke:#777;stroke-width:2;stroke-dasharray:7 6;fill:none}.box{fill:#fff;stroke:#777;stroke-width:1.5}</style>
+  <rect width="960" height="290" fill="#fff"/>
+  <rect x="20" y="28" width="174" height="67" rx="3" class="box"/><text x="38" y="57" class="label">스테레오 영상</text><text x="38" y="79" class="small">차량 측 입력</text>
+  <rect x="20" y="119" width="174" height="67" rx="3" class="box"/><text x="38" y="148" class="label">IMU 측정</text><text x="38" y="170" class="small">측정 시각 유지</text>
+  <path d="M194 62H238V102H260M194 153H238V128H260" class="line"/>
+  <rect x="260" y="86" width="181" height="66" rx="3" class="box"/><text x="278" y="115" class="label">cuVSLAM</text><text x="278" y="137" class="small">연속 궤적 + 지도</text>
+  <path d="M441 119H486" class="line"/>
+  <rect x="486" y="86" width="183" height="66" rx="3" class="box"/><text x="504" y="115" class="label">비교 기준 정렬</text><text x="504" y="137" class="small">시간 · 좌표계 · 품질</text>
+  <path d="M669 119H711" class="line"/>
+  <rect x="711" y="86" width="229" height="66" rx="3" class="box"/><text x="729" y="115" class="label">보정 필터 실험</text><text x="729" y="137" class="small">효과의 독립 검증은 별도</text>
+  <rect x="260" y="193" width="181" height="65" rx="3" class="box"/><text x="278" y="221" class="label">CCTV 관측</text><text x="278" y="243" class="small">시야 내 간헐적 위치</text>
+  <path d="M441 226H579V152" class="dash"/>
+  <text x="20" y="275" class="small">실선: 차량 측 연속 추정 · 점선: 외부 관측을 연결하는 실험 경로</text>
+</svg>

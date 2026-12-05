@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Robotics Software Portfolio</title>
+  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="academic-home.css">
+</head>
+<body>
+<main class="academic-home">
+  <section class="profile">
+    <div class="profile-photo" aria-label="프로필 사진 자리"></div>
+    <div class="profile-text">
+      <h1 aria-label="이름 자리">&nbsp;</h1>
+      <p>로봇의 위치 추정과 시각 인식을 연구합니다. 고정 CCTV와 차량 카메라의 교차 시점 측위, 스테레오·IMU 기반 cuVSLAM, 외부 기준을 이용한 위치 검증을 수행했습니다.</p>
+      <p class="profile-links"><a href="cv.html">CV</a> &nbsp; / &nbsp; <a href="https://github.com/doyoon323">GitHub</a></p>
+    </div>
+  </section>
+  <section class="academic-section">
+    <h2>Education</h2>
+    <p>성균관대학교 소프트웨어학과 · 재학 중</p>
+  </section>
+  <section class="academic-section">
+    <h2>Experience</h2>
+    <p><strong>로보틱스 시각 측위 연구 · ICT 인턴십</strong><br>2026.08 – 현재</p>
+    <p>CCTV–차량 교차 시점 측위와 스테레오·IMU 기반 cuVSLAM을 연구하고, 현장 데이터와 LiDAR 기준 궤적으로 위치 추정을 분석했습니다.</p>
+  </section>
+  <section class="academic-section">
+    <h2>Projects</h2>
+    <article class="academic-project">
+      <a href="case-cctv.html"><img src="assets/media/pptx/cross-view-correspondences.png" alt="CCTV와 차량 영상의 교차 시점 대응점"></a>
+      <div><h3><a href="case-cctv.html">CCTV–차량 교차 시점 측위</a></h3><p>2026 · 개인 수행</p><p>CCTV와 차량 영상의 대응점 및 깊이를 이용해 차량 위치를 추정하고, 현장 데이터에서 PnP 내점 분포와 카메라별 오차를 분석했습니다.</p><p><a href="case-cctv.html">Project Page</a></p></div>
+    </article>
+    <article class="academic-project">
+      <a href="case-vio.html"><img src="assets/charts/nov-stereo-scale-comparison.png" alt="스테레오 보정 설정별 거리 비교"></a>
+      <div><h3><a href="case-vio.html">cuVSLAM·지도·GT 진단</a></h3><p>2026 · 개인 수행</p><p>스테레오 보정값에 따른 이동 거리의 축척 변화를 분석하고, 차량 궤적과 LiDAR 기준 궤적의 정합을 평가했습니다.</p><p><a href="case-vio.html">Project Page</a></p></div>
+    </article>
+    <article class="academic-project">
+      <a href="case-fusion.html"><img src="assets/diagrams/nov-capture-delay.png" alt="CCTV 촬영과 관측 도착 시간"></a>
+      <div><h3><a href="case-fusion.html">지연된 CCTV 관측과 cuVSLAM 결합</a></h3><p>2026 · 개인 수행</p><p>촬영 시각에 외부 위치 관측을 반영하는 방법을 실험하고, 보류 구간에서 단순 결합의 위치 잔차를 비교했습니다.</p><p><a href="case-fusion.html">Project Page</a></p></div>
+    </article>
+    <article class="academic-project"><a href="case-postgres.html"><img src="assets/media/postgres-explain.png" alt="PostgreSQL 실행 계획" loading="lazy"></a><div><h3><a href="case-postgres.html">PostgreSQL Query Planner for LIMIT Queries</a></h3><p>데이터베이스 프로젝트</p><p>PostgreSQL의 Index Scan 비용 모델을 수정하고 EXPLAIN과 디버그 로그로 실행 계획의 변화를 조사했습니다.</p><p><a href="case-postgres.html">Project Page</a></p></div></article>
+    <article class="academic-project"><a href="case-industry.html"><img src="assets/media/industry/inventory.png" alt="농업 부산물 관리 앱" loading="lazy"></a><div><h3><a href="case-industry.html">농업 부산물 통합관리 플랫폼</a></h3><p>2025 · 산학협력 · 성균관대학교 × 브라운스킨</p><p>농업 부산물 수거·유통 앱에서 주소를 지도 마커로 변환하고, 고정 마커의 좌표를 재사용하는 캐시를 구현했습니다.</p><p><a href="case-industry.html">Project Page</a></p></div></article>
+    <article class="academic-project"><a href="case-order.html"><img src="assets/media/order/throughput.png" alt="선착순 주문 시스템 부하 테스트 처리량 비교" loading="lazy"></a><div><h3><a href="case-order.html">선착순 주문 시스템</a></h3><p>백엔드 프로젝트</p><p>동시 주문 시 재고 정합성을 다루기 위해 비관적 락, 낙관적 락, Redis Lua를 비교하고 Kafka 기반 주문 처리 구조를 설계했습니다.</p><p><a href="case-order.html">Project Page</a></p></div></article>
+  </section>
+  <footer>Robotics Software Engineering</footer>
+</main>
+</body>
+</html>

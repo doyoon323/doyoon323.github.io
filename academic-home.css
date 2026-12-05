@@ -1,0 +1,18 @@
+.academic-home{max-width:760px;margin:0 auto;padding:0 14px;font-size:14px;line-height:1.35}
+.academic-home p{margin:0 0 10px;max-width:none}
+.academic-home a{color:#1f4574}
+.profile{display:grid;grid-template-columns:38% 62%;align-items:center;min-height:290px;padding:24px 0}
+.profile-photo{width:78%;aspect-ratio:1/1.12;margin:auto}
+.profile-text{padding:15px 18px}
+.profile h1{text-align:center;font-size:32px;font-weight:400;margin:0 0 12px;min-height:40px}
+.profile-links{text-align:center;margin-top:18px!important}
+.academic-section{border-top:1px solid #c7c7c7;padding:24px 6px 18px}
+.academic-section h2{font-size:24px;font-weight:400;margin:0 0 18px}
+.academic-project{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center;margin:0 0 22px}
+.academic-project img{width:200px;max-height:135px;object-fit:contain}
+.academic-project h3{font-size:15px;font-weight:700;margin:0 0 4px}
+.academic-project h3 a{color:#111}
+.academic-project p{margin:0 0 4px}
+.academic-project.text-only{padding-left:220px;display:block}
+.academic-home footer{border-top:1px solid #c7c7c7;padding:18px 6px;color:#555;font-size:12px}
+@media(max-width:600px){.profile{grid-template-columns:1fr;min-height:0}.profile-photo{display:none}.profile-text{padding:10px 0}.academic-project{grid-template-columns:120px 1fr;gap:12px}.academic-project img{width:120px}.academic-project.text-only{padding-left:0}}

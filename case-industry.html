@@ -1,0 +1,32 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>농업 부산물 수거·유통 관리 플랫폼</title><link rel="stylesheet" href="portfolio.css"></head><body><div class="shell"><header class="top"><a class="brand" href="index.html">Robotics Software Portfolio</a><nav><a href="index.html">Projects</a><a href="cv.html">CV</a><a href="https://github.com/doyoon323">GitHub</a></nav></header><header class="article-head"><h1>농업 부산물 수거·유통 관리 플랫폼</h1><p>기업과 함께 만든 관리 플랫폼에서 주소 좌표 변환과 지도 기능 구현</p><div class="meta">2025 · 산학협력 · 성균관대학교 × 브라운스킨</div><div class="project-actions"><a href="#map-demo">지도 화면</a><a href="#map-design">캐시 설계</a><a href="index.html">프로젝트 목록</a></div></header><div class="project-summary"><b>내 기여</b> 같은 주소를 지도에 다시 표시할 때 좌표 변환 요청을 피하도록 앱에 좌표 캐시를 구현했습니다.</div><main class="story" id="overview">
+  <section id="map-demo">
+    <h2>지역별 재고에서 운송까지</h2>
+    <p>농업 부산물 수거와 유통을 관리하는 산학협력 프로젝트입니다. 팀은 농가·유통·전처리·관리자용 앱을 구성했습니다. 저는 주소를 지도에 표시할 수 있는 좌표로 변환하고, 반복 조회를 줄이는 위치 데이터 처리를 구현했습니다.</p>
+    <div class="pair">
+      <figure><img src="assets/media/industry/inventory.png" alt="지역별 재고 마커와 품목 필터"><figcaption>관리자 재고 지도. 품목과 작업 단계에 따라 지역별 분포를 확인합니다.</figcaption></figure>
+      <figure><img src="assets/media/industry/transport.png" alt="운송 경로와 전처리사 이동 상태"><figcaption>운송 지도. 수거 지점과 유통 지점, 현재 운송 상태를 함께 표시합니다.</figcaption></figure>
+    </div>
+  </section>
+  <section id="map-design">
+    <h2>반복 조회를 줄이는 지도 좌표 캐시</h2>
+    <p>재고 화면을 다시 열거나 필터를 바꿔도 같은 지역의 마커는 같은 좌표를 사용합니다. 이때마다 주소 변환 API를 호출할 필요가 없어, 지도 앱의 Dart 코드에서 조회한 위도·경도를 메모리에 저장했습니다.</p>
+    <div class="formula">주소 → 앱 메모리에서 좌표 조회<br>├ 적중 → 저장한 위도·경도 재사용 → 마커 표시<br>└ 미적중 → Kakao API 조회 → 결과 저장 → 마커 표시</div>
+    <h3>각 기술이 맡은 역할</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">기술</th><th scope="col">구현에 사용한 방식</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Flutter / Dart</th><td>주소 조회 결과를 지도에서 사용할 좌표 형식인 <code>LatLng</code>로 다룹니다.</td></tr>
+        <tr><th scope="row">Kakao API</th><td>캐시에 없는 주소를 위도·경도로 변환합니다.</td></tr>
+        <tr><th scope="row">앱 메모리 캐시</th><td>지역과 주소를 문자열 키로 사용해 좌표를 저장하고, 같은 키를 다시 조회할 때 재사용합니다.</td></tr>
+        <tr><th scope="row">좌표 범위 판정</th><td>주어진 위도·경도가 지정한 범위 안에 있는지 검사합니다.</td></tr>
+      </tbody>
+    </table></div>
+    <p>캐시의 효과는 같은 주소에 대한 재호출을 피하는 데 있습니다. 발표 화면은 재고와 운송 지도에서 좌표가 어떻게 쓰이는지 보여줍니다. API 호출량과 화면 응답시간의 전후 측정값은 기록에 없습니다.</p>
+  </section>
+  <section id="screens">
+    <h2>발표자료 속 지도 화면</h2>
+    <figure><a href="assets/media/industry/admin-map.jpg"><img src="assets/media/industry/admin-map.jpg" alt="관리자 앱의 지역별 재고 지도와 필터 화면" loading="lazy"></a><figcaption>관리자 앱에서 유형·품목을 필터링하고 지역별 재고를 지도에서 확인하는 흐름입니다. 산학 보고서 PPTX의 팀 구현 화면입니다.</figcaption></figure>
+    <figure><a href="assets/media/industry/delivery-tracking.jpg"><img src="assets/media/industry/delivery-tracking.jpg" alt="요청 내역에서 운송 지도와 상세 상태로 이동하는 흐름" loading="lazy"></a><figcaption>요청 내역에서 배송 조회를 열고 지도와 상세 상태를 확인하는 팀 구현 화면입니다. 두 이미지는 클릭하면 원본 크기로 열립니다.</figcaption></figure>
+    <p>화면 속 수치는 시연에 표시된 값입니다. 캐시 적용에 따른 API 호출 감소량은 별도 측정 기록이 확인되지 않았습니다.</p>
+  </section>
+</main><footer class="foot">농업 부산물 수거·유통 관리 플랫폼</footer></div></body></html>
